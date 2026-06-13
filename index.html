@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Conf 2026 - Ticket Generator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">🎟️ Coding Conf</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Coding Conf 2026</h2>
+    <p>Join 3000+ developers in Austin, TX on Jan 31, 2026. 2 days of world-class talks, hands-on workshops, and networking with the best minds in web development.</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <h2>What You Get</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>50+ Speakers</h3>
+        <p>Engineers from Google, Meta, Vercel sharing real insights.</p>
+      </div>
+      <div class="card">
+        <h3>Live Workshops</h3>
+        <p>Build projects with mentors. Take code home, not just notes.</p>
+      </div>
+      <div class="card">
+        <h3>Networking</h3>
+        <p>Connect with devs, recruiters, and founders. Your next job is here.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT + FORM -->
+  <section id="contact" class="form-section">
+    <h1>Your Journey to Coding Conf 2026 Starts Here!</h1>
+    <p>Secure your spot at next year’s biggest coding conference.</p>
+
+    <form id="ticketForm">
+      <div>
+        <label for="formAvatar">Upload Avatar</label>
+        <div class="file-upload" id="fileUploadBox">
+          <input type="file" id="formAvatar" accept="image/*" required>
+          <span>📷 Drag & drop or click to upload</span>
+        </div>
+      </div>
+
+      <div>
+        <label for="formName">Full Name</label>
+        <input type="text" id="formName" required>
+      </div>
+
+      <div>
+        <label for="formEmail">Email Address</label>
+        <input type="email" id="formEmail" placeholder="example@email.com" required>
+      </div>
+
+      <div>
+        <label for="formGithub">GitHub Username</label>
+        <input type="text" id="formGithub" placeholder="@yourusername" required>
+      </div>
+
+      <button type="submit">Generate My Ticket</button>
+    </form>
+  </section>
+
+
+  <!-- SUCCESS + TICKET - Hidden initially -->
+  <section id="successSection" class="hidden">
+    <h1>Congrats, <span id="displayHeaderName">Jonatan Kristof</span>!<br>Your ticket is ready.</h1>
+    <p>We've emailed your ticket to <span id="displayHeaderEmail">jonatan@email.com</span> and will send updates in the run up to the event.</p> 
+
+    <div class="ticket">
+      <div class="ticket-left">
+        <div class="ticket-header">
+          <img src="images/logo-mark.svg" alt="logo">
+          <div>
+            <h2>Coding Conf</h2>
+            <p>Jan 31, 2026 / Austin, TX</p>
+          </div>
+        </div>
+        
+
+        <div class="ticket-user">
+          <img id="ticketAvatar" class="avatar" src="images/image-avatar.jpg" alt="avatar">
+          <div>
+            <h3 id="ticketName">Jonatan Kristof</h3>
+            <p>
+              <img src="images/icon-github.svg" alt="GitHub"> 
+              <span id="ticketGithub">@jonatankristof0101</span>
+            </p>
+          </div>
+          
+          </div>
+       <div class="ticket-number" id="ticketSerial">#59578</div>
+</div>
+    </div>
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>
